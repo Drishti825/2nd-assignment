@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Drishti</h1>
+    <p>Aspiring IT profession</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Cricket</h2>
+    <p>I love playing cricket in my free time.</p>
+
+    <ol id="hobbyList">
+        <li>Improves fitness</li>
+        <li>Builds teamwork</li>
+        <li>Reduces stress</li>
+    </ol>
+
+    <input type="text" id="newItem" placeholder="Add new benefit">
+    <button onclick="addItem()">Add</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am learning web development.</p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Project 1</h3>
+        <p>HTML project</p>
+    </div>
+
+    <div class="project">
+        <h3>Project 2</h3>
+        <p>CSS project</p>
+    </div>
+
+    <div class="project">
+        <h3>Project 3</h3>
+        <p>Portfolio</p>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p id="dateTime"></p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
